@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoLoot | Lootbox de Higiene Biodegradável</title>
+  <meta name="description" content="EcoLoot: Lootbox de produtos de higiene biodegradáveis. Planos por assinatura com foco em Saúde Pública e Meio Ambiente. Base em Arapongas, PR." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <img id="logoimg" src="logo.png" alt="">
+      <a href="index.html" class="logo" aria-label="EcoLoot - Página inicial">EcoLoot</a>
+      
+
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a class="active" href="index.html">Início</a></li>
+          <li><a href="planos.html">Planos</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="carrinho.html">Carrinho <span id="cart-count" class="badge">0</span></a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a class="cta" href="cadastro.html">Assine já</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Surpreenda-se todo mês com higiene biodegradável</h1>
+        <p>Lootboxes com sabonetes, shampoos, perfumes e itens de cuidado pessoal com fórmulas seguras, biodegradáveis e produzidas com responsabilidade ambiental.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="planos.html">Conhecer Planos</a>
+          <a class="btn ghost" href="sobre.html">Nossa missão</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights container">
+      <h2>Por que a EcoLoot?</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Segurança e Biodegradabilidade</h3>
+          <p>Produtos com ingredientes de baixo impacto ambiental e seguros para você e sua família.</p>
+        </article>
+        <article class="card">
+          <h3>Compromisso com a Saúde Pública</h3>
+          <p>Curadoria responsável aliando higiene, bem-estar e práticas sustentáveis.</p>
+        </article>
+        <article class="card">
+          <h3>Assinatura Flexível</h3>
+          <p>Planos Bronze, Prata, Ouro e VIP para diferentes perfis e necessidades.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="plans-preview container">
+      <h2>Planos a partir de R$ 39,90</h2>
+      <div class="plan-grid">
+        <div class="plan-card">
+          <h3>Bronze</h3>
+          <p class="price">R$ 39,90/mês</p>
+          <ul>
+            <li>De 2 a 3 itens surpresa</li>
+            <li>Amostras de novidades</li>
+            <li>Entrega mensal</li>
+          </ul>
+          <button class="btn add-to-cart" data-id="bronze" data-name="Plano Bronze" data-price="39.90" data-type="plano">Adicionar ao carrinho</button>
+        </div>
+        <div class="plan-card">
+          <h3>Prata</h3>
+          <p class="price">R$ 59,90/mês</p>
+          <ul>
+            <li>De 4 a 6 itens surpresa</li>
+            <li>Itens tamanho padrão</li>
+            <li>Benefícios sazonais</li>
+          </ul>
+          <button class="btn add-to-cart" data-id="prata" data-name="Plano Prata" data-price="59.90" data-type="plano">Adicionar ao carrinho</button>
+        </div>
+        <div class="plan-card highlight">
+          <h3>Ouro</h3>
+          <p class="price">R$ 79,90/mês</p>
+          <ul>
+            <li>De 6 a 8 itens surpresa</li>
+            <li>1 item exclusivo por mês</li>
+            <li>Prioridade no suporte</li>
+          </ul>
+          <button class="btn add-to-cart" data-id="ouro" data-name="Plano Ouro" data-price="79.90" data-type="plano">Adicionar ao carrinho</button>
+        </div>
+        <div class="plan-card vip">
+          <h3>VIP</h3>
+          <p class="price">R$ 109,90/mês</p>
+          <ul>
+            <li>De 8 a 10 itens surpresa premium</li>
+            <li>Primeiros lançamentos</li>
+            <li>Brindes especiais</li>
+          </ul>
+          <button class="btn add-to-cart" data-id="vip" data-name="Plano VIP" data-price="109.90" data-type="plano">Adicionar ao carrinho</button>
+        </div>
+      </div>
+      <div class="center">
+        <a class="btn secondary" href="planos.html">Comparar todos os planos</a>
+      </div>
+    </section>
+
+    <section class="sustainability container">
+      <h2>Menos resíduos, mais cuidado</h2>
+      <p>
+        Nossas seleções priorizam embalagens recicláveis, insumos de origem responsável e fórmulas biodegradáveis. Queremos reduzir a pegada ambiental sem abrir mão de qualidade, aroma e experiência.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>EcoLoot</h4>
+        <p>Arapongas, Paraná • Produtos de higiene biodegradáveis por assinatura.</p>
+      </div>
+     <div>
+        <h4>Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="planos.html">Planos</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos.html">Termos de Uso</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p><a href="mailto:contato@ecoloot.com.br">contato@ecoloot.com.br</a></p>
+        <div class="social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>© <span id="year"></span> EcoLoot. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

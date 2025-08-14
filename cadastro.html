@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro | EcoLoot</title>
+  <meta name="description" content="Crie sua conta EcoLoot." />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body data-page="cadastro">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">EcoLoot</a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="planos.html">Planos</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="carrinho.html">Carrinho <span id="cart-count" class="badge">0</span></a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a class="active cta" href="cadastro.html">Assine já</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container auth">
+    <section class="auth-card">
+      <h1>Criar conta</h1>
+      <form id="signup-form" class="form" novalidate>
+        <div class="form-group">
+          <label for="signup-name">Nome completo</label>
+          <input type="text" id="signup-name" name="name" placeholder="Seu nome" required minlength="3" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="form-group">
+          <label for="signup-email">E-mail</label>
+          <input type="email" id="signup-email" name="email" placeholder="seu@email.com" required />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="form-group">
+          <label for="signup-password">Senha</label>
+          <input type="password" id="signup-password" name="password" placeholder="Mínimo 6 caracteres" required minlength="6" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="form-group">
+          <label for="signup-confirm">Confirmar senha</label>
+          <input type="password" id="signup-confirm" name="confirm" placeholder="Repita a senha" required minlength="6" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="signup-terms" required />
+          <label for="signup-terms">Concordo com os termos e políticas (fictícios)</label>
+        </div>
+        <button class="btn primary" type="submit">Criar conta</button>
+        <p class="form-note">Já tem conta? <a href="login.html">Entrar</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>EcoLoot</h4>
+        <p>Arapongas, Paraná • Produtos de higiene biodegradáveis por assinatura.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="planos.html">Planos</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos.html">Termos de Uso</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p><a href="mailto:contato@ecoloot.com.br">contato@ecoloot.com.br</a></p>
+        <div class="social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>© <span id="year"></span> EcoLoot. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

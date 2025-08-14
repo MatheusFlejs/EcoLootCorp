@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planos | EcoLoot</title>
+  <meta name="description" content="Escolha o plano EcoLoot ideal: Bronze, Prata, Ouro e VIP. Lootbox mensal com itens de higiene biodegradáveis." />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body data-page="planos">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">EcoLoot</a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a class="active" href="planos.html">Planos</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="carrinho.html">Carrinho <span id="cart-count" class="badge">0</span></a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a class="cta" href="cadastro.html">Assine já</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <section class="page-hero">
+      <h1>Escolha seu plano</h1>
+      <p>Todo mês, uma caixa surpresa com itens de higiene biodegradáveis. Você escolhe o nível de descoberta e benefício.</p>
+    </section>
+
+    <section class="plan-grid">
+      <div class="plan-card">
+        <h3>Bronze</h3>
+        <p class="price">R$ 39,90/mês</p>
+        <ul>
+          <li>2–3 itens surpresa</li>
+          <li>Amostras e miniaturas</li>
+          <li>Ideal para experimentar</li>
+        </ul>
+        <button class="btn add-to-cart" data-id="bronze" data-name="Plano Bronze" data-price="39.90" data-type="plano">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="plan-card">
+        <h3>Prata</h3>
+        <p class="price">R$ 59,90/mês</p>
+        <ul>
+          <li>4–6 itens surpresa</li>
+          <li>Formatos padrão</li>
+          <li>Equilíbrio custo-benefício</li>
+        </ul>
+        <button class="btn add-to-cart" data-id="prata" data-name="Plano Prata" data-price="59.90" data-type="plano">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="plan-card highlight">
+        <h3>Ouro</h3>
+        <p class="price">R$ 79,90/mês</p>
+        <ul>
+          <li>6–8 itens surpresa</li>
+          <li>1 item exclusivo mensal</li>
+          <li>Prioridade no suporte</li>
+        </ul>
+        <button class="btn add-to-cart" data-id="ouro" data-name="Plano Ouro" data-price="79.90" data-type="plano">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="plan-card vip">
+        <h3>VIP</h3>
+        <p class="price">R$ 109,90/mês</p>
+        <ul>
+          <li>8–10 itens premium</li>
+          <li>Lançamentos antecipados</li>
+          <li>Brindes especiais</li>
+        </ul>
+        <button class="btn add-to-cart" data-id="vip" data-name="Plano VIP" data-price="109.90" data-type="plano">Adicionar ao carrinho</button>
+      </div>
+    </section>
+
+    <section class="plans-details">
+      <h2>O que pode vir na sua EcoLoot?</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Sabonetes e Shampoos</h3>
+          <p>Fórmulas biodegradáveis, fragrâncias naturais e embalagens recicláveis.</p>
+        </article>
+        <article class="card">
+          <h3>Desodorantes e Perfumes</h3>
+          <p>Opções sem alumínio, base botânica e aromas suaves (uso consciente).</p>
+        </article>
+        <article class="card">
+          <h3>Cuidados Extras</h3>
+          <p>Condicionadores, cremes hidratantes, escovas de bambu e mais.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>EcoLoot</h4>
+        <p>Arapongas, Paraná • Produtos de higiene biodegradáveis por assinatura.</p>
+      </div>
+     <div>
+        <h4>Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="planos.html">Planos</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos.html">Termos de Uso</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p><a href="mailto:contato@ecoloot.com.br">contato@ecoloot.com.br</a></p>
+        <div class="social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>© <span id="year"></span> EcoLoot. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
